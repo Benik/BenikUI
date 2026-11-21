@@ -199,7 +199,7 @@ local function SkinAuctionator()
 
 	S:HandleEditBox(ConfigFrame.ContributeLink.InputBox)
 	S:HandleEditBox(ConfigFrame.DiscordLink.InputBox)
-	S:HandleEditBox(ConfigFrame.BugReportLink.InputBox)
+--	S:HandleEditBox(ConfigFrame.BugReportLink.InputBox)
 
 	for _, child in next, {CancelFrame:GetChildren()} do
 		if child.iconAtlas == 'UI-RefreshButton' then

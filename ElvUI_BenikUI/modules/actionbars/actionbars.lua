@@ -199,6 +199,7 @@ local function VehicleExit()
 end
 
 function mod:Init()
+	if E.IsGamepadActive then return end
 	mod:StyleBackdrops()
 	mod:PetShadows()
 	mod:StyleColor()
