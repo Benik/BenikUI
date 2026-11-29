@@ -364,7 +364,13 @@ function mod:Init()
 end
 
 function mod:PLAYER_LOGIN()
-	mod:Init()
+	-- ElvUI creates its unit frames in UF:LoadUnits, run from the oUF factory queue at PLAYER_LOGIN.
+	-- UF.unitstoload is set to nil when that is done. If it still exists, the frames are not there yet.
+	if UF.unitstoload then
+		hooksecurefunc(UF, 'LoadUnits', function() mod:Init() end)
+	else
+		mod:Init()
+	end
 end
 
 function mod:Initialize()
