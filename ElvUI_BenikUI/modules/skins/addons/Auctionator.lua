@@ -29,6 +29,7 @@ local function SkinAuctionator()
 
 	local ShoppingFrame = _G.AuctionatorShoppingFrame
 	S:HandleEditBox(ShoppingFrame.SearchOptions.SearchString)
+	S:HandleButton(ShoppingFrame.SearchOptions.ResetSearchStringButton)
 	S:HandleButton(ShoppingFrame.SearchOptions.SearchButton)
 	S:HandleButton(ShoppingFrame.SearchOptions.MoreButton)
 	S:HandleButton(ShoppingFrame.SearchOptions.AddToListButton)
@@ -49,10 +50,10 @@ local function SkinAuctionator()
 	RecentsTab:Height(26)
 
 	S:HandleScrollBar(ShoppingFrame.ListsContainer.ScrollBar)
-	S:HandleScrollBar(ShoppingFrame.RecentsContainer.ScrollBar)
+	S:HandleTrimScrollBar(ShoppingFrame.RecentsContainer.ScrollBar)
 
 	S:HandleFrame(ShoppingFrame.ShoppingResultsInset)
-	S:HandleScrollBar(ShoppingFrame.ResultsListing.ScrollArea.ScrollBar)
+	S:HandleTrimScrollBar(ShoppingFrame.ResultsListing.ScrollArea.ScrollBar)
 
 	HandleHeaders(ShoppingFrame.ResultsListing)
 

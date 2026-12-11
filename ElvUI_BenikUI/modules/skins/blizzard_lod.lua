@@ -750,7 +750,7 @@ local function style_HelpFrame()
 	end
 	_G.HelpFrame.backdrop:BuiStyle("Outside")
 end
-S:AddCallbackForAddon("Blizzard_UIPanels_Game", "BenikUI_HelpFrame",style_HelpFrame)
+S:AddCallbackForAddon("Blizzard_HelpFrame", "BenikUI_HelpFrame",style_HelpFrame)
 
 -- HousingDashboard
 local function style_HousingDashboard()

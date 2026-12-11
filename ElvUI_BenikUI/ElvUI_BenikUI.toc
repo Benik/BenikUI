@@ -1,4 +1,4 @@
-## Interface: 16001, 120100, 120105
+## Interface: 16001, 120100, 120107
 ## Author: Benik
 ## Version: 5.20
 ## Title: |cff1784d1ElvUI|r |cff00c0faBenikUI|r |cfd9b9b9bMidnight|r [AllowLoadGameType standard]
